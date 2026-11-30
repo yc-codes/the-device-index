@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-30T14:38:42.932Z",
+  "at": "2026-11-30T14:45:23.158Z",
   "attempts": {
     "macbook-air": 1795957192874,
     "macbook-neo": 1795958065683,
@@ -24,7 +24,7 @@
     "apple-watch-ultra": 1796048404089,
     "apple-tv-4k": 1796048803811,
     "homepod": 1796049123804,
-    "homepod-mini": 1795956792737
+    "homepod-mini": 1796049524535
   },
   "blockedUntil": null,
   "failed": 0
