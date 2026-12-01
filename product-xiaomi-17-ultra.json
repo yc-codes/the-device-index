@@ -3,7 +3,7 @@
   "name": "Xiaomi 17 Ultra",
   "category": "Phones",
   "brand": "Xiaomi",
-  "image": "https://i03.appmifile.com/458_item_in/01/10/2026/c3cedc6abfa65c2f7d6769c468abb59e.png?width=200&height=200",
+  "image": "https://i03.appmifile.com/752_item_in/22/07/2026/772b53ea261b248203ef7bb418f35dd0.png?width=200&height=200",
   "variants": [
     {
       "id": "16gb-512gb",
@@ -40,15 +40,15 @@
           "display": "₹139,999",
           "part": "4224101017",
           "url": "https://store.mi.com/in/item/3224101431",
-          "at": "2026-11-30T13:40:44.686Z",
+          "at": "2026-12-01T21:04:42.496Z",
           "source": "Xiaomi India",
           "availability": "in-stock",
           "refundEligible": false,
-          "expiresAt": "2026-12-02T01:40:44.686Z"
+          "expiresAt": "2026-12-03T09:04:42.496Z"
         }
       ],
       "part": "4224101017",
-      "image": "https://i03.appmifile.com/458_item_in/01/10/2026/c3cedc6abfa65c2f7d6769c468abb59e.png?width=200&height=200"
+      "image": "https://i03.appmifile.com/752_item_in/22/07/2026/772b53ea261b248203ef7bb418f35dd0.png?width=200&height=200"
     }
   ],
   "dimensions": [
@@ -91,7 +91,7 @@
     "Market": "India"
   },
   "defaultVariant": "16gb-512gb-white",
-  "pricedAt": "2026-11-30T13:40:44.686Z",
+  "pricedAt": "2026-12-01T21:04:42.496Z",
   "failedStores": [],
   "research": {
     "checkedAt": "2026-10-31",
