@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-01T23:15:31.257Z",
+  "at": "2026-12-01T23:46:05.421Z",
   "attempts": {
     "macbook-air": 1796162962786,
     "macbook-neo": 1796163835145,
@@ -9,7 +9,7 @@
     "mac-studio": 1796165867738,
     "studio-display": 1796166212104,
     "studio-display-xdr": 1796166580653,
-    "iphone-18-pro": 1796053894831,
+    "iphone-18-pro": 1796166932436,
     "iphone-air": 1796055745072,
     "iphone-duo": 1796056481509,
     "iphone-17": 1796057129927,
@@ -27,5 +27,5 @@
     "homepod-mini": 1796162561788
   },
   "blockedUntil": null,
-  "failed": 0
+  "failed": 1
 }
