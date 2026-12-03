@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T01:33:30.626Z",
+  "at": "2026-12-03T02:47:21.903Z",
   "attempts": {
     "macbook-air": 1796162962786,
     "macbook-neo": 1796163835145,
@@ -19,7 +19,7 @@
     "ipad-air": 1796173002182,
     "ipad": 1796174259200,
     "ipad-mini": 1796174891680,
-    "apple-watch": 1796159085855,
+    "apple-watch": 1796264208169,
     "apple-watch-se": 1796160921061,
     "apple-watch-ultra": 1796161441376,
     "apple-tv-4k": 1796161841417,
@@ -27,5 +27,5 @@
     "homepod-mini": 1796162561788
   },
   "blockedUntil": null,
-  "failed": 1
+  "failed": 0
 }
