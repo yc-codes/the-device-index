@@ -55,11 +55,11 @@
           "display": "₹52,999",
           "part": "4224101193",
           "url": "https://store.mi.com/in/item/3224101696",
-          "at": "2026-12-06T11:55:04.821Z",
+          "at": "2026-12-07T13:25:42.454Z",
           "source": "Xiaomi India",
           "availability": "in-stock",
           "refundEligible": false,
-          "expiresAt": "2026-12-07T23:55:04.821Z"
+          "expiresAt": "2026-12-09T01:25:42.454Z"
         }
       ],
       "part": "4224101193",
@@ -110,7 +110,7 @@
     "Market": "India"
   },
   "defaultVariant": "8gb-256gb-secret-sunrise",
-  "pricedAt": "2026-12-06T11:55:04.821Z",
+  "pricedAt": "2026-12-07T13:25:42.454Z",
   "failedStores": [],
   "research": {
     "checkedAt": "2026-10-31",
