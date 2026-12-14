@@ -6948,15 +6948,15 @@
           "display": "₹139,999",
           "part": "4224101017",
           "url": "https://store.mi.com/in/item/3224101431",
-          "at": "2026-12-13T17:42:44.689Z",
+          "at": "2026-12-14T19:14:53.976Z",
           "source": "Xiaomi India",
           "availability": "in-stock",
           "refundEligible": false,
-          "expiresAt": "2026-12-15T05:42:44.689Z"
+          "expiresAt": "2026-12-16T07:14:53.976Z"
         }
       ],
       "configurations": 2,
-      "pricedAt": "2026-12-13T17:42:44.689Z"
+      "pricedAt": "2026-12-14T19:14:53.976Z"
     },
     {
       "id": "xiaomi-17t",
@@ -6977,15 +6977,15 @@
           "display": "₹69,999",
           "part": "4224101106",
           "url": "https://store.mi.com/in/item/3224101583",
-          "at": "2026-12-13T17:42:44.689Z",
+          "at": "2026-12-14T19:14:53.976Z",
           "source": "Xiaomi India",
           "availability": "in-stock",
           "refundEligible": false,
-          "expiresAt": "2026-12-15T05:42:44.689Z"
+          "expiresAt": "2026-12-16T07:14:53.976Z"
         }
       ],
       "configurations": 3,
-      "pricedAt": "2026-12-13T17:42:44.689Z"
+      "pricedAt": "2026-12-14T19:14:53.976Z"
     },
     {
       "id": "redmi-note-15-pro-plus-5g",
@@ -6993,28 +6993,15 @@
       "category": "Phones",
       "brand": "Xiaomi",
       "ready": true,
-      "priceStatus": "collected",
+      "priceStatus": "pending",
       "image": "https://i03.appmifile.com/665_item_in/27/01/2026/2e82f70b1cd0d35cdfd2332ef540ecee.png?width=200&height=200",
       "variant": {
-        "id": "8gb-256gb-carbon-black",
-        "label": "8GB RAM · 256GB storage · Carbon Black"
+        "id": "8gb-256gb",
+        "label": "8GB RAM · 256GB storage"
       },
-      "prices": [
-        {
-          "code": "in",
-          "local": 39999,
-          "display": "₹39,999",
-          "part": "4224100960",
-          "url": "https://store.mi.com/in/item/3224101364",
-          "at": "2026-12-13T17:42:44.689Z",
-          "source": "Xiaomi India",
-          "availability": "in-stock",
-          "refundEligible": false,
-          "expiresAt": "2026-12-15T05:42:44.689Z"
-        }
-      ],
+      "prices": [],
       "configurations": 4,
-      "pricedAt": "2026-12-13T17:42:44.689Z"
+      "pricedAt": "2026-12-14T19:14:53.976Z"
     },
     {
       "id": "redmi-note-17-pro-5g",
@@ -7035,15 +7022,15 @@
           "display": "₹40,999",
           "part": "4224101186",
           "url": "https://store.mi.com/in/item/3224101689",
-          "at": "2026-12-13T17:42:44.689Z",
+          "at": "2026-12-14T19:14:53.976Z",
           "source": "Xiaomi India",
           "availability": "in-stock",
           "refundEligible": false,
-          "expiresAt": "2026-12-15T05:42:44.689Z"
+          "expiresAt": "2026-12-16T07:14:53.976Z"
         }
       ],
       "configurations": 3,
-      "pricedAt": "2026-12-13T17:42:44.689Z"
+      "pricedAt": "2026-12-14T19:14:53.976Z"
     },
     {
       "id": "redmi-note-17-pro-max-5g",
@@ -7064,15 +7051,15 @@
           "display": "₹52,999",
           "part": "4224101193",
           "url": "https://store.mi.com/in/item/3224101696",
-          "at": "2026-12-13T17:42:44.689Z",
+          "at": "2026-12-14T19:14:53.976Z",
           "source": "Xiaomi India",
           "availability": "in-stock",
           "refundEligible": false,
-          "expiresAt": "2026-12-15T05:42:44.689Z"
+          "expiresAt": "2026-12-16T07:14:53.976Z"
         }
       ],
       "configurations": 3,
-      "pricedAt": "2026-12-13T17:42:44.689Z"
+      "pricedAt": "2026-12-14T19:14:53.976Z"
     },
     {
       "id": "redmi-note-17-5g",
@@ -7093,15 +7080,15 @@
           "display": "₹30,999",
           "part": "4224101142",
           "url": "https://store.mi.com/in/item/3224101632",
-          "at": "2026-12-13T17:42:44.689Z",
+          "at": "2026-12-14T19:14:53.976Z",
           "source": "Xiaomi India",
           "availability": "in-stock",
           "refundEligible": false,
-          "expiresAt": "2026-12-15T05:42:44.689Z"
+          "expiresAt": "2026-12-16T07:14:53.976Z"
         }
       ],
       "configurations": 3,
-      "pricedAt": "2026-12-13T17:42:44.689Z"
+      "pricedAt": "2026-12-14T19:14:53.976Z"
     },
     {
       "id": "poco-x8-pro",
@@ -7287,15 +7274,15 @@
           "display": "₹39,999",
           "part": "4224101026",
           "url": "https://store.mi.com/in/item/3224101440",
-          "at": "2026-12-13T17:42:46.082Z",
+          "at": "2026-12-14T19:14:55.464Z",
           "source": "Xiaomi India",
           "availability": "in-stock",
           "refundEligible": false,
-          "expiresAt": "2026-12-15T05:42:46.082Z"
+          "expiresAt": "2026-12-16T07:14:55.464Z"
         }
       ],
       "configurations": 1,
-      "pricedAt": "2026-12-13T17:42:46.082Z"
+      "pricedAt": "2026-12-14T19:14:55.464Z"
     },
     {
       "id": "redmi-pad-2-pro",
@@ -7316,15 +7303,15 @@
           "display": "₹29,999",
           "part": "4224100927",
           "url": "https://store.mi.com/in/item/3224101322",
-          "at": "2026-12-13T17:42:46.082Z",
+          "at": "2026-12-14T19:14:55.464Z",
           "source": "Xiaomi India",
           "availability": "in-stock",
           "refundEligible": false,
-          "expiresAt": "2026-12-15T05:42:46.082Z"
+          "expiresAt": "2026-12-16T07:14:55.464Z"
         }
       ],
       "configurations": 1,
-      "pricedAt": "2026-12-13T17:42:46.082Z"
+      "pricedAt": "2026-12-14T19:14:55.464Z"
     },
     {
       "id": "redmi-pad-2-pro-5g",
@@ -7345,15 +7332,15 @@
           "display": "₹32,999",
           "part": "4224100917",
           "url": "https://store.mi.com/in/item/3224101312",
-          "at": "2026-12-13T17:42:46.082Z",
+          "at": "2026-12-14T19:14:55.464Z",
           "source": "Xiaomi India",
           "availability": "in-stock",
           "refundEligible": false,
-          "expiresAt": "2026-12-15T05:42:46.082Z"
+          "expiresAt": "2026-12-16T07:14:55.464Z"
         }
       ],
       "configurations": 1,
-      "pricedAt": "2026-12-13T17:42:46.082Z"
+      "pricedAt": "2026-12-14T19:14:55.464Z"
     },
     {
       "id": "lenovo-idea-tab-pro",
