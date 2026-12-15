@@ -33,21 +33,8 @@
         "storage": "512GB",
         "color": "White"
       },
-      "prices": [
-        {
-          "code": "in",
-          "local": 139999,
-          "display": "₹139,999",
-          "part": "4224101017",
-          "url": "https://store.mi.com/in/item/3224101431",
-          "at": "2026-12-14T19:14:53.976Z",
-          "source": "Xiaomi India",
-          "availability": "in-stock",
-          "refundEligible": false,
-          "expiresAt": "2026-12-16T07:14:53.976Z"
-        }
-      ],
-      "part": "4224101017",
+      "prices": [],
+      "part": "3224101431",
       "image": "https://i03.appmifile.com/752_item_in/22/07/2026/772b53ea261b248203ef7bb418f35dd0.png?width=200&height=200"
     }
   ],
@@ -90,8 +77,8 @@
   "fixed": {
     "Market": "India"
   },
-  "defaultVariant": "16gb-512gb-white",
-  "pricedAt": "2026-12-14T19:14:53.976Z",
+  "defaultVariant": "16gb-512gb",
+  "pricedAt": "2026-12-15T23:06:09.790Z",
   "failedStores": [],
   "research": {
     "checkedAt": "2026-10-31",
