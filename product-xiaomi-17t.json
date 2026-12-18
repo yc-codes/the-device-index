@@ -55,11 +55,11 @@
           "display": "₹69,999",
           "part": "4224101106",
           "url": "https://store.mi.com/in/item/3224101583",
-          "at": "2026-12-17T09:50:39.571Z",
+          "at": "2026-12-18T09:36:14.499Z",
           "source": "Xiaomi India",
           "availability": "in-stock",
           "refundEligible": false,
-          "expiresAt": "2026-12-18T21:50:39.571Z"
+          "expiresAt": "2026-12-19T21:36:14.499Z"
         }
       ],
       "part": "4224101106",
@@ -110,7 +110,7 @@
     "Market": "India"
   },
   "defaultVariant": "12gb-256gb-violet",
-  "pricedAt": "2026-12-17T09:50:39.571Z",
+  "pricedAt": "2026-12-18T09:36:14.499Z",
   "failedStores": [],
   "research": {
     "checkedAt": "2026-10-31",

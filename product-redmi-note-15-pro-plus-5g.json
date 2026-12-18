@@ -63,8 +63,21 @@
         "storage": "256GB",
         "color": "Carbon Black"
       },
-      "prices": [],
-      "part": "3224101364",
+      "prices": [
+        {
+          "code": "in",
+          "local": 39999,
+          "display": "₹39,999",
+          "part": "4224100960",
+          "url": "https://store.mi.com/in/item/3224101364",
+          "at": "2026-12-18T09:36:14.499Z",
+          "source": "Xiaomi India",
+          "availability": "in-stock",
+          "refundEligible": false,
+          "expiresAt": "2026-12-19T21:36:14.499Z"
+        }
+      ],
+      "part": "4224100960",
       "image": "https://i03.appmifile.com/665_item_in/27/01/2026/2e82f70b1cd0d35cdfd2332ef540ecee.png?width=200&height=200"
     }
   ],
@@ -115,8 +128,8 @@
   "fixed": {
     "Market": "India"
   },
-  "defaultVariant": "8gb-256gb",
-  "pricedAt": "2026-12-17T09:50:39.571Z",
+  "defaultVariant": "8gb-256gb-carbon-black",
+  "pricedAt": "2026-12-18T09:36:14.499Z",
   "failedStores": [],
   "research": {
     "checkedAt": "2026-10-31",
