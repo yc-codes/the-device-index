@@ -55,11 +55,11 @@
           "display": "₹40,999",
           "part": "4224101186",
           "url": "https://store.mi.com/in/item/3224101689",
-          "at": "2026-12-18T09:36:14.499Z",
+          "at": "2026-12-19T09:13:06.911Z",
           "source": "Xiaomi India",
           "availability": "in-stock",
           "refundEligible": false,
-          "expiresAt": "2026-12-19T21:36:14.499Z"
+          "expiresAt": "2026-12-20T21:13:06.911Z"
         }
       ],
       "part": "4224101186",
@@ -110,7 +110,7 @@
     "Market": "India"
   },
   "defaultVariant": "8gb-128gb-cloud-blue",
-  "pricedAt": "2026-12-18T09:36:14.499Z",
+  "pricedAt": "2026-12-19T09:13:06.911Z",
   "failedStores": [],
   "research": {
     "checkedAt": "2026-10-31",
