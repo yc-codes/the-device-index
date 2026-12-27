@@ -55,11 +55,11 @@
           "display": "₹30,999",
           "part": "4224101142",
           "url": "https://store.mi.com/in/item/3224101632",
-          "at": "2026-12-26T09:58:40.697Z",
+          "at": "2026-12-27T10:16:29.293Z",
           "source": "Xiaomi India",
           "availability": "in-stock",
           "refundEligible": false,
-          "expiresAt": "2026-12-27T21:58:40.697Z"
+          "expiresAt": "2026-12-28T22:16:29.293Z"
         }
       ],
       "part": "4224101142",
@@ -110,7 +110,7 @@
     "Market": "India"
   },
   "defaultVariant": "6gb-128gb-arctic-blue",
-  "pricedAt": "2026-12-26T09:58:40.697Z",
+  "pricedAt": "2026-12-27T10:16:29.293Z",
   "failedStores": [],
   "research": {
     "checkedAt": "2026-10-31",
