@@ -1,11 +1,11 @@
 {
-  "at": "2027-01-01T12:51:52.137Z",
+  "at": "2027-01-01T12:58:00.414Z",
   "attempts": {
     "macbook-air": 1798805376029,
     "macbook-neo": 1798806248925,
     "macbook-pro": 1798806632737,
     "imac": 1798807073302,
-    "mac-mini": 1798720943357,
+    "mac-mini": 1798807913416,
     "mac-studio": 1798721311390,
     "studio-display": 1798721655548,
     "studio-display-xdr": 1798722023849,
@@ -27,5 +27,5 @@
     "homepod-mini": 1798804975488
   },
   "blockedUntil": null,
-  "failed": 10
+  "failed": 11
 }
