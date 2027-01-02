@@ -92,7 +92,9 @@
   },
   "defaultVariant": "16gb-512gb-white",
   "pricedAt": "2027-01-01T11:04:48.422Z",
-  "failedStores": [],
+  "failedStores": [
+    "in"
+  ],
   "research": {
     "checkedAt": "2026-10-31",
     "sources": [
